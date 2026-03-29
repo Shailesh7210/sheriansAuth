@@ -1,0 +1,55 @@
+# Dependencies
+node_modules/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Runtime files
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Build / production
+dist/
+build/
+
+# Cache
+.cache/
+.parcel-cache/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE / Editor
+.vscode/
+.idea/
+
+# TypeScript (if used)
+*.tsbuildinfo
+
+# Coverage
+coverage/
+
+# Optional: uploads (if using multer/cloud storage)
+uploads/
+
+# Optional: local database files
+*.sqlite
+
+# Temporary files
+tmp/
+temp/
+
+# Nodemon
+nodemon.json
